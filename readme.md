@@ -28,3 +28,9 @@ npm run dev             # frontend
 uvicorn api:app --reload  # backend
 docker compose up qdrant # db
 ```
+
+🐳 Production
+
+```bash
+docker compose -f docker-compose.prod.yml up -d --build
+```
