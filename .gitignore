@@ -1,0 +1,28 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.log
+
+# Python
+__pycache__/
+venv/
+.env
+.env.*
+*.pyc
+
+# Docker volumes / data
+qdrant/data/
+qdrant/storage/
+qdrant/snapshots/
+docker-data/
+docker-volumes/
+
+# Local runtime
+*.pid
+.DS_Store
+
+# Ollama models cache
+.ollama/
+ollama/
+models/
